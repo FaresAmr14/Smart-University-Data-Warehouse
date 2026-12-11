@@ -1,0 +1,201 @@
+SourceCourseID,CourseName,CreditHours,CourseLevel
+CRS0001,Principles of Computer Science,3,Level 4
+CRS0002,Introduction to Computer Science,3,Level 2
+CRS0003,Applied Computer Science,4,Level 2
+CRS0004,Principles of Computer Science,4,Level 4
+CRS0005,Special Topics in Computer Science,3,Level 4
+CRS0006,Introduction to Computer Science,4,Level 1
+CRS0007,Professional Computer Science,3,Level 3
+CRS0008,Professional Computer Science,4,Level 1
+CRS0009,Principles of Computer Science,2,Level 3
+CRS0010,Introduction to Computer Science,3,Level 4
+CRS0011,Applied Artificial Intelligence,3,Level 4
+CRS0012,Principles of Artificial Intelligence,3,Level 1
+CRS0013,Advanced Artificial Intelligence,3,Level 1
+CRS0014,Special Topics in Artificial Intelligence,3,Level 4
+CRS0015,Special Topics in Artificial Intelligence,2,Level 2
+CRS0016,Advanced Artificial Intelligence,4,Level 2
+CRS0017,Introduction to Artificial Intelligence,4,Level 3
+CRS0018,Principles of Artificial Intelligence,3,Level 1
+CRS0019,Advanced Artificial Intelligence,2,Level 2
+CRS0020,Principles of Artificial Intelligence,3,Level 3
+CRS0021,Modern Information Systems,4,Level 1
+CRS0022,Introduction to Information Systems,3,Level 2
+CRS0023,Practical Information Systems,3,Level 4
+CRS0024,Professional Information Systems,3,Level 2
+CRS0025,Applied Information Systems,2,Level 4
+CRS0026,Applied Information Systems,3,Level 3
+CRS0027,Modern Information Systems,4,Level 2
+CRS0028,Modern Information Systems,2,Level 3
+CRS0029,Fundamentals of Information Systems,2,Level 3
+CRS0030,Fundamentals of Information Systems,3,Level 4
+CRS0031,Modern Cybersecurity,3,Level 4
+CRS0032,Research in Cybersecurity,3,Level 3
+CRS0033,Special Topics in Cybersecurity,3,Level 2
+CRS0034,Advanced Cybersecurity,3,Level 4
+CRS0035,Modern Cybersecurity,3,Level 4
+CRS0036,Fundamentals of Cybersecurity,4,Level 4
+CRS0037,Modern Cybersecurity,3,Level 3
+CRS0038,Modern Cybersecurity,4,Level 1
+CRS0039,Advanced Cybersecurity,2,Level 3
+CRS0040,Practical Cybersecurity,3,Level 1
+CRS0041,Advanced Data Science,4,Level 3
+CRS0042,Principles of Data Science,3,Level 2
+CRS0043,Research in Data Science,4,Level 4
+CRS0044,Research in Data Science,4,Level 3
+CRS0045,Fundamentals of Data Science,3,Level 4
+CRS0046,Research in Data Science,3,Level 3
+CRS0047,Professional Data Science,4,Level 4
+CRS0048,Professional Data Science,4,Level 4
+CRS0049,Special Topics in Data Science,2,Level 4
+CRS0050,Professional Data Science,3,Level 2
+CRS0051,Special Topics in Electrical Engineering,2,Level 3
+CRS0052,Fundamentals of Electrical Engineering,4,Level 2
+CRS0053,Practical Electrical Engineering,4,Level 1
+CRS0054,Special Topics in Electrical Engineering,3,Level 1
+CRS0055,Principles of Electrical Engineering,3,Level 3
+CRS0056,Modern Electrical Engineering,3,Level 2
+CRS0057,Modern Electrical Engineering,2,Level 4
+CRS0058,Advanced Electrical Engineering,3,Level 3
+CRS0059,Principles of Electrical Engineering,3,Level 2
+CRS0060,Modern Electrical Engineering,4,Level 4
+CRS0061,Fundamentals of Mechanical Engineering,2,Level 3
+CRS0062,Principles of Mechanical Engineering,3,Level 2
+CRS0063,Professional Mechanical Engineering,3,Level 3
+CRS0064,Introduction to Mechanical Engineering,3,Level 3
+CRS0065,Fundamentals of Mechanical Engineering,4,Level 2
+CRS0066,Special Topics in Mechanical Engineering,2,Level 3
+CRS0067,Research in Mechanical Engineering,2,Level 2
+CRS0068,Modern Mechanical Engineering,4,Level 2
+CRS0069,Professional Mechanical Engineering,2,Level 2
+CRS0070,Practical Mechanical Engineering,3,Level 1
+CRS0071,Introduction to Civil Engineering,4,Level 3
+CRS0072,Professional Civil Engineering,3,Level 4
+CRS0073,Modern Civil Engineering,2,Level 4
+CRS0074,Practical Civil Engineering,2,Level 1
+CRS0075,Applied Civil Engineering,4,Level 2
+CRS0076,Special Topics in Civil Engineering,3,Level 3
+CRS0077,Research in Civil Engineering,3,Level 4
+CRS0078,Principles of Civil Engineering,3,Level 2
+CRS0079,Fundamentals of Civil Engineering,3,Level 4
+CRS0080,Fundamentals of Civil Engineering,4,Level 4
+CRS0081,Advanced Architecture,3,Level 4
+CRS0082,Modern Architecture,4,Level 4
+CRS0083,Fundamentals of Architecture,3,Level 2
+CRS0084,Applied Architecture,4,Level 4
+CRS0085,Applied Architecture,4,Level 1
+CRS0086,Applied Architecture,2,Level 2
+CRS0087,Advanced Architecture,3,Level 2
+CRS0088,Principles of Architecture,4,Level 4
+CRS0089,Principles of Architecture,2,Level 3
+CRS0090,Research in Architecture,3,Level 3
+CRS0091,Principles of Business Administration,4,Level 4
+CRS0092,Modern Business Administration,2,Level 3
+CRS0093,Applied Business Administration,3,Level 3
+CRS0094,Principles of Business Administration,3,Level 3
+CRS0095,Special Topics in Business Administration,3,Level 3
+CRS0096,Fundamentals of Business Administration,3,Level 1
+CRS0097,Modern Business Administration,3,Level 2
+CRS0098,Introduction to Business Administration,4,Level 1
+CRS0099,Fundamentals of Business Administration,3,Level 2
+CRS0100,Principles of Business Administration,4,Level 2
+CRS0101,Professional Accounting,2,Level 1
+CRS0102,Special Topics in Accounting,3,Level 1
+CRS0103,Practical Accounting,3,Level 4
+CRS0104,Practical Accounting,2,Level 3
+CRS0105,Practical Accounting,3,Level 4
+CRS0106,Special Topics in Accounting,3,Level 1
+CRS0107,Introduction to Accounting,2,Level 2
+CRS0108,Applied Accounting,3,Level 1
+CRS0109,Practical Accounting,3,Level 3
+CRS0110,Introduction to Accounting,3,Level 1
+CRS0111,Practical Economics,3,Level 3
+CRS0112,Professional Economics,3,Level 2
+CRS0113,Modern Economics,3,Level 4
+CRS0114,Fundamentals of Economics,3,Level 4
+CRS0115,Modern Economics,4,Level 2
+CRS0116,Applied Economics,3,Level 2
+CRS0117,Practical Economics,3,Level 3
+CRS0118,Advanced Economics,2,Level 1
+CRS0119,Professional Economics,3,Level 3
+CRS0120,Practical Economics,3,Level 4
+CRS0121,Research in Marketing,2,Level 4
+CRS0122,Advanced Marketing,4,Level 3
+CRS0123,Introduction to Marketing,3,Level 3
+CRS0124,Fundamentals of Marketing,2,Level 2
+CRS0125,Fundamentals of Marketing,4,Level 3
+CRS0126,Fundamentals of Marketing,3,Level 2
+CRS0127,Advanced Marketing,3,Level 3
+CRS0128,Advanced Marketing,3,Level 3
+CRS0129,Research in Marketing,3,Level 3
+CRS0130,Principles of Marketing,3,Level 1
+CRS0131,Advanced Pharmacy,2,Level 2
+CRS0132,Professional Pharmacy,3,Level 4
+CRS0133,Modern Pharmacy,3,Level 4
+CRS0134,Principles of Pharmacy,3,Level 1
+CRS0135,Fundamentals of Pharmacy,4,Level 2
+CRS0136,Professional Pharmacy,4,Level 1
+CRS0137,Principles of Pharmacy,3,Level 3
+CRS0138,Applied Pharmacy,3,Level 3
+CRS0139,Advanced Pharmacy,3,Level 4
+CRS0140,Advanced Pharmacy,4,Level 4
+CRS0141,Introduction to Clinical Pharmacy,3,Level 1
+CRS0142,Applied Clinical Pharmacy,4,Level 3
+CRS0143,Modern Clinical Pharmacy,3,Level 1
+CRS0144,Applied Clinical Pharmacy,3,Level 1
+CRS0145,Modern Clinical Pharmacy,3,Level 1
+CRS0146,Professional Clinical Pharmacy,3,Level 1
+CRS0147,Practical Clinical Pharmacy,4,Level 2
+CRS0148,Principles of Clinical Pharmacy,2,Level 3
+CRS0149,Practical Clinical Pharmacy,3,Level 4
+CRS0150,Practical Clinical Pharmacy,2,Level 2
+CRS0151,Introduction to Medicine,3,Level 1
+CRS0152,Research in Medicine,2,Level 1
+CRS0153,Special Topics in Medicine,3,Level 4
+CRS0154,Applied Medicine,3,Level 2
+CRS0155,Practical Medicine,3,Level 1
+CRS0156,Applied Medicine,2,Level 3
+CRS0157,Professional Medicine,3,Level 4
+CRS0158,Principles of Medicine,3,Level 3
+CRS0159,Principles of Medicine,3,Level 1
+CRS0160,Practical Medicine,3,Level 1
+CRS0161,Introduction to Dentistry,4,Level 2
+CRS0162,Applied Dentistry,2,Level 3
+CRS0163,Introduction to Dentistry,3,Level 4
+CRS0164,Applied Dentistry,2,Level 3
+CRS0165,Applied Dentistry,4,Level 1
+CRS0166,Introduction to Dentistry,3,Level 3
+CRS0167,Applied Dentistry,3,Level 2
+CRS0168,Research in Dentistry,3,Level 1
+CRS0169,Practical Dentistry,3,Level 3
+CRS0170,Practical Dentistry,3,Level 2
+CRS0171,Professional Law,3,Level 4
+CRS0172,Practical Law,3,Level 3
+CRS0173,Modern Law,4,Level 2
+CRS0174,Applied Law,4,Level 2
+CRS0175,Special Topics in Law,4,Level 3
+CRS0176,Applied Law,2,Level 1
+CRS0177,Special Topics in Law,3,Level 1
+CRS0178,Professional Law,4,Level 3
+CRS0179,Modern Law,4,Level 4
+CRS0180,Professional Law,3,Level 1
+CRS0181,Special Topics in Languages,3,Level 4
+CRS0182,Advanced Languages,4,Level 2
+CRS0183,Special Topics in Languages,3,Level 2
+CRS0184,Introduction to Languages,2,Level 4
+CRS0185,Practical Languages,4,Level 3
+CRS0186,Research in Languages,2,Level 4
+CRS0187,Principles of Languages,3,Level 4
+CRS0188,Advanced Languages,3,Level 4
+CRS0189,Modern Languages,2,Level 2
+CRS0190,Advanced Languages,3,Level 1
+CRS0191,Professional Mass Communication,4,Level 4
+CRS0192,Practical Mass Communication,4,Level 4
+CRS0193,Practical Mass Communication,2,Level 1
+CRS0194,Advanced Mass Communication,2,Level 4
+CRS0195,Practical Mass Communication,3,Level 1
+CRS0196,Principles of Mass Communication,3,Level 1
+CRS0197,Modern Mass Communication,3,Level 2
+CRS0198,Special Topics in Mass Communication,2,Level 4
+CRS0199,Principles of Mass Communication,4,Level 3
+CRS0200,Modern Mass Communication,3,Level 2

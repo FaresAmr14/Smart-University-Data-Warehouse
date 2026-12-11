@@ -1,24 +1,26 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
+env/
 
-# Environment
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
-# Logs
-logs/*
-!logs/.gitkeep
-
-# OS
+# macOS
 .DS_Store
-Thumbs.db
 
-# Database files
-*.mdf
-*.ldf
+# Backups
+*.backup
 *.bak
+*before_incremental_test*.csv
 
-# IDE
-.idea/
+# Logs and temporary files
+*.log
+.pytest_cache/

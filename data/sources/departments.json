@@ -1,0 +1,102 @@
+[
+  {
+    "SourceDepartmentID": "DPT001",
+    "DepartmentName": "Computer Science",
+    "FacultyName": "Faculty of Computing and AI"
+  },
+  {
+    "SourceDepartmentID": "DPT002",
+    "DepartmentName": "Artificial Intelligence",
+    "FacultyName": "Faculty of Computing and AI"
+  },
+  {
+    "SourceDepartmentID": "DPT003",
+    "DepartmentName": "Information Systems",
+    "FacultyName": "Faculty of Computing and AI"
+  },
+  {
+    "SourceDepartmentID": "DPT004",
+    "DepartmentName": "Cybersecurity",
+    "FacultyName": "Faculty of Computing and AI"
+  },
+  {
+    "SourceDepartmentID": "DPT005",
+    "DepartmentName": "Data Science",
+    "FacultyName": "Faculty of Computing and AI"
+  },
+  {
+    "SourceDepartmentID": "DPT006",
+    "DepartmentName": "Electrical Engineering",
+    "FacultyName": "Faculty of Engineering"
+  },
+  {
+    "SourceDepartmentID": "DPT007",
+    "DepartmentName": "Mechanical Engineering",
+    "FacultyName": "Faculty of Engineering"
+  },
+  {
+    "SourceDepartmentID": "DPT008",
+    "DepartmentName": "Civil Engineering",
+    "FacultyName": "Faculty of Engineering"
+  },
+  {
+    "SourceDepartmentID": "DPT009",
+    "DepartmentName": "Architecture",
+    "FacultyName": "Faculty of Engineering"
+  },
+  {
+    "SourceDepartmentID": "DPT010",
+    "DepartmentName": "Business Administration",
+    "FacultyName": "Faculty of Business"
+  },
+  {
+    "SourceDepartmentID": "DPT011",
+    "DepartmentName": "Accounting",
+    "FacultyName": "Faculty of Business"
+  },
+  {
+    "SourceDepartmentID": "DPT012",
+    "DepartmentName": "Economics",
+    "FacultyName": "Faculty of Business"
+  },
+  {
+    "SourceDepartmentID": "DPT013",
+    "DepartmentName": "Marketing",
+    "FacultyName": "Faculty of Business"
+  },
+  {
+    "SourceDepartmentID": "DPT014",
+    "DepartmentName": "Pharmacy",
+    "FacultyName": "Faculty of Pharmacy"
+  },
+  {
+    "SourceDepartmentID": "DPT015",
+    "DepartmentName": "Clinical Pharmacy",
+    "FacultyName": "Faculty of Pharmacy"
+  },
+  {
+    "SourceDepartmentID": "DPT016",
+    "DepartmentName": "Medicine",
+    "FacultyName": "Faculty of Medicine"
+  },
+  {
+    "SourceDepartmentID": "DPT017",
+    "DepartmentName": "Dentistry",
+    "FacultyName": "Faculty of Dentistry"
+  },
+  {
+    "SourceDepartmentID": "DPT018",
+    "DepartmentName": "Law",
+    "FacultyName": "Faculty of Law"
+  },
+  {
+    "SourceDepartmentID": "DPT019",
+    "DepartmentName": "Languages",
+    "FacultyName": "Faculty of Languages"
+  },
+  {
+    "SourceDepartmentID": "DPT020",
+    "DepartmentName": "Mass Communication",
+    "FacultyName": "Faculty of Media"
+  }
+]

@@ -1,0 +1,12 @@
+SourceStudentID,FirstName,LastName,Gender,DateOfBirth,Email
+STU000001,Youssef,Mohamed,Male,2005-05-08,stu000001@university.edu
+STU000002,Ali,Fathy,Male,2000-11-24,
+STU000003,Nada,Mostafa,Male,not-a-date,stu000003@university.edu
+STU000004,   Khaled   ,Khalil,Male,2004-01-18,stu000004@university.edu
+STU000005,Habiba,Mostafa,Female,2001-08-19,stu000005@university.edu
+STU000006,Ahmed,Samir,Female,2006-03-23,stu000006@university.edu
+STU000007,Mariam,Ibrahim,Female,2001-04-25,stu000007@university.edu
+STU000008,Youssef,Ahmed,Female,2003-02-12,stu000008@university.edu
+STU000009,Laila,Ibrahim,Female,2006-01-24,stu000009@university.edu
+STU000010,Habiba,Ahmed,Female,2003-02-18,stu000010@university.edu
+STU000001,Youssef,Mohamed,Male,2005-05-08,stu000001@university.edu

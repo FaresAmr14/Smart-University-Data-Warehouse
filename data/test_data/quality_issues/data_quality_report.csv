@@ -1,0 +1,10 @@
+Issue,Severity,Count
+Duplicate Enrollment,ERROR,1
+Duplicate Student,ERROR,1
+Invalid Birth Date,ERROR,1
+Invalid Enrollment Date,ERROR,1
+Invalid Enrollment Status,ERROR,1
+Invalid Grade,ERROR,1
+Invalid Student Reference,ERROR,1
+Missing Email,ERROR,1
+Extra Whitespace,WARNING,1
