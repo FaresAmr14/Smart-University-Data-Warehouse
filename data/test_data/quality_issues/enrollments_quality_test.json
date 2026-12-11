@@ -1,0 +1,123 @@
+[
+  {
+    "SourceEnrollmentID": "ENR0000001",
+    "SourceStudentID": "STU002749",
+    "SourceCourseID": "CRS0011",
+    "SourceDepartmentID": "DPT002",
+    "EnrollmentDate": "2023-11-16",
+    "AcademicYear": "2023/2024",
+    "SemesterName": "Fall",
+    "Grade": 125,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000002",
+    "SourceStudentID": "STU999999",
+    "SourceCourseID": "CRS0004",
+    "SourceDepartmentID": "DPT001",
+    "EnrollmentDate": "2026-04-02",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Spring",
+    "Grade": 78.71,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000003",
+    "SourceStudentID": "STU001323",
+    "SourceCourseID": "CRS0139",
+    "SourceDepartmentID": "DPT014",
+    "EnrollmentDate": "invalid-date",
+    "AcademicYear": "2022/2023",
+    "SemesterName": "Fall",
+    "Grade": 52.9,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000004",
+    "SourceStudentID": "STU003209",
+    "SourceCourseID": "CRS0194",
+    "SourceDepartmentID": "DPT020",
+    "EnrollmentDate": "2026-01-04",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Fall",
+    "Grade": null,
+    "EnrollmentStatus": "Unknown Status"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000005",
+    "SourceStudentID": "STU001180",
+    "SourceCourseID": "CRS0189",
+    "SourceDepartmentID": "DPT019",
+    "EnrollmentDate": "2025-11-04",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Fall",
+    "Grade": null,
+    "EnrollmentStatus": "In Progress"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000006",
+    "SourceStudentID": "STU007104",
+    "SourceCourseID": "CRS0022",
+    "SourceDepartmentID": "DPT003",
+    "EnrollmentDate": "2025-12-16",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Fall",
+    "Grade": 63.73,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000007",
+    "SourceStudentID": "STU001086",
+    "SourceCourseID": "CRS0008",
+    "SourceDepartmentID": "DPT001",
+    "EnrollmentDate": "2026-03-29",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Spring",
+    "Grade": 72.15,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000008",
+    "SourceStudentID": "STU006887",
+    "SourceCourseID": "CRS0094",
+    "SourceDepartmentID": "DPT010",
+    "EnrollmentDate": "2023-09-07",
+    "AcademicYear": "2023/2024",
+    "SemesterName": "Fall",
+    "Grade": 55.32,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000009",
+    "SourceStudentID": "STU003159",
+    "SourceCourseID": "CRS0003",
+    "SourceDepartmentID": "DPT001",
+    "EnrollmentDate": "2022-09-20",
+    "AcademicYear": "2022/2023",
+    "SemesterName": "Fall",
+    "Grade": 54.0,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000010",
+    "SourceStudentID": "STU008600",
+    "SourceCourseID": "CRS0057",
+    "SourceDepartmentID": "DPT006",
+    "EnrollmentDate": "2023-09-24",
+    "AcademicYear": "2023/2024",
+    "SemesterName": "Fall",
+    "Grade": 99.46,
+    "EnrollmentStatus": "Completed"
+  },
+  {
+    "SourceEnrollmentID": "ENR0000005",
+    "SourceStudentID": "STU001180",
+    "SourceCourseID": "CRS0189",
+    "SourceDepartmentID": "DPT019",
+    "EnrollmentDate": "2025-11-04",
+    "AcademicYear": "2025/2026",
+    "SemesterName": "Fall",
+    "Grade": null,
+    "EnrollmentStatus": "In Progress"
+  }
+]
