@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-from database import load_analytics_data
+from demo_data import load_demo_data
 
 
 # ==========================================================
@@ -53,98 +53,34 @@ st.markdown(
 )
 
 st.caption(
-    "Data Source: SmartUniversityDW | "
-    "Schema: dbo | View: vw_Enrollment_Analytics"
+    "DEMO VERSION | Synthetic university data | "
+    "No live database connection"
+)
+
+st.info(
+    "This dashboard uses generated demonstration data. "
+    "It is not connected to a real university database."
 )
 
 st.divider()
 
 
 # ==========================================================
-# DATABASE CONNECTION
+# DEMONSTRATION DATA
 # ==========================================================
 
-if "analytics_df" not in st.session_state:
-    st.session_state.analytics_df = None
+@st.cache_data(show_spinner="Preparing demonstration data...")
+def get_dashboard_data():
+    return load_demo_data()
+
+
+df = get_dashboard_data()
 
 with st.sidebar:
-    st.header("Database Connection")
-
-    st.caption(
-        "Connect directly to the university "
-        "Data Warehouse."
-    )
-
-    with st.form("database_connection"):
-        password = st.text_input(
-            "SQL Server Password",
-            type="password",
-            help="Password is used for this connection only."
-        )
-
-        connect_button = st.form_submit_button(
-            "Connect to SQL Server",
-            width="stretch"
-        )
-
-    if connect_button:
-        if not password:
-            st.warning("Please enter the SQL Server password.")
-        else:
-            with st.spinner("Connecting and loading analytics data..."):
-                try:
-                    dataframe = load_analytics_data(password)
-
-                    st.session_state.analytics_df = dataframe
-
-                    st.success(
-                        f"Connected successfully. "
-                        f"{len(dataframe):,} rows loaded."
-                    )
-
-                except Exception as error:
-                    st.error("Database connection or query failed.")
-                    st.exception(error)
-
-    if st.session_state.analytics_df is not None:
-        st.success("Database connected")
-        st.caption(
-            f"{len(st.session_state.analytics_df):,} "
-            "records loaded"
-        )
-
-        if st.button("Disconnect / Clear Data", width="stretch"):
-            st.session_state.analytics_df = None
-            st.rerun()
-
-
-# ==========================================================
-# CONNECTION CHECK
-# ==========================================================
-
-if st.session_state.analytics_df is None:
-    st.info(
-        "Connect to SQL Server from the sidebar "
-        "to load the dashboard."
-    )
-
-    st.markdown("""
-    ### Dashboard Features
-
-    - Enrollment KPIs
-    - Enrollment status analysis
-    - Department performance
-    - Course performance
-    - Academic term analysis
-    - Monthly enrollment trends
-    - Interactive filters
-    - CSV export
-    """)
-
-    st.stop()
-
-
-df = st.session_state.analytics_df.copy()
+    st.header("Demo Environment")
+    st.success("Demo data loaded")
+    st.caption(f"{len(df):,} synthetic enrollment records")
+    st.caption("No SQL Server or local terminal required.")
 
 
 # ==========================================================
