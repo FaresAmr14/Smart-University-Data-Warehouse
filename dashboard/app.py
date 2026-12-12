@@ -49,7 +49,7 @@ st.title("🎓 Smart University Analytics Dashboard")
 
 st.markdown(
     "Interactive analytics powered by "
-    "**SQL Server Data Warehouse**."
+    "**synthetic university demonstration data**.""
 )
 
 st.caption(
