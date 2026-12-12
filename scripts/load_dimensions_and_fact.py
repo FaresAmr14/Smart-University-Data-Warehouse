@@ -3,6 +3,13 @@ import pyodbc
 import getpass
 from datetime import datetime
 
+from etl.common.logging_config import (
+    get_logger,
+    log_pipeline_start,
+    log_pipeline_success,
+    log_pipeline_failure,
+)
+
 
 # ============================================================
 # CONFIGURATION
@@ -1364,6 +1371,11 @@ def process_staging_batch(
 ):
 
     dw_batch_id = None
+    logger = get_logger("DWTransformation")
+    logger.info(
+        "STAGING BATCH PROCESSING STARTED | StagingBatchID=%s",
+        staging_batch_id
+    )
 
     print("\n")
     print("=" * 65)
@@ -1510,6 +1522,12 @@ def process_staging_batch(
         print("Rows Rejected: 0")
         print("Lineage Records:", lineage_inserted)
         print("Batch Status: Completed")
+        logger.info(
+            "DW BATCH COMPLETED | StagingBatchID=%s | DWBatchID=%s "
+            "| RowsRead=%s | RowsInserted=%s | RowsUpdated=%s | LineageRecords=%s",
+            staging_batch_id, dw_batch_id, rows_read,
+            rows_inserted, rows_updated, lineage_inserted
+        )
 
         return True
 
@@ -1522,6 +1540,7 @@ def process_staging_batch(
 
         print("Staging Batch ID:", staging_batch_id)
         print("Error:", error)
+        log_pipeline_failure(logger, DW_PIPELINE, error, dw_batch_id)
 
         connection.rollback()
 
@@ -1536,6 +1555,10 @@ def process_staging_batch(
                 )
 
                 print("ERROR SUCCESSFULLY LOGGED IN SQL SERVER")
+                logger.info(
+                    "TRANSFORMATION ERROR SAVED TO SQL SERVER | DWBatchID=%s",
+                    dw_batch_id
+                )
 
             except Exception as log_error:
 
@@ -1553,6 +1576,10 @@ def process_staging_batch(
             except Exception as batch_error:
 
                 print("Could not update batch status:", batch_error)
+                logger.exception(
+                    "FAILED TO MARK DW BATCH AS FAILED | DWBatchID=%s",
+                    dw_batch_id
+                )
 
         return False
 
@@ -1564,6 +1591,8 @@ def process_staging_batch(
 def main():
 
     connection = None
+    logger = get_logger("DWTransformation")
+    log_pipeline_start(logger, DW_PIPELINE)
 
     print("\n")
     print("=" * 65)
@@ -1576,6 +1605,7 @@ def main():
         connection = get_connection()
 
         print("\nSQL Server connection successful.")
+        logger.info("SQL SERVER CONNECTION SUCCESSFUL")
 
         cursor = connection.cursor()
 
@@ -1587,6 +1617,7 @@ def main():
 
             print("\nNo pending Staging Batches.")
             print("Data Warehouse is already up to date.")
+            log_pipeline_success(logger, DW_PIPELINE)
 
             return
 
@@ -1625,17 +1656,28 @@ def main():
         if failed == 0:
 
             print("Pipeline Status: Completed")
+            log_pipeline_success(logger, DW_PIPELINE)
 
         else:
 
             print("Pipeline Status: Failed")
+            logger.error(
+                "DW PIPELINE FINISHED WITH FAILURES | SuccessfulBatches=%s | FailedBatches=%s",
+                successful, failed
+            )
 
         print_final_counts(connection.cursor())
+        logger.info(
+            "DW PIPELINE SUMMARY | SuccessfulBatches=%s | FailedBatches=%s",
+            successful,
+            failed
+        )
 
     except Exception as error:
 
         print("\nMAIN PIPELINE ERROR:")
         print(error)
+        log_pipeline_failure(logger, DW_PIPELINE, error)
 
     finally:
 
