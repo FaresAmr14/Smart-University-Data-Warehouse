@@ -24,3 +24,9 @@ env/
 # Logs and temporary files
 *.log
 .pytest_cache/
+
+# Runtime logs
+logs/
+
+# Local agent tooling
+.agents/

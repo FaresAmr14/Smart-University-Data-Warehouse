@@ -1,6 +1,6 @@
-
-import pyodbc
 import getpass
+import uuid
+import pyodbc
 
 SERVER = "10.211.55.3,1433"
 DATABASE = "SmartUniversityDW"
@@ -16,106 +16,94 @@ connection_string = (
     f"PWD={password};"
     "Encrypt=yes;"
     "TrustServerCertificate=yes;"
+    "Connection Timeout=10;"
 )
 
 connection = None
+cursor = None
+test_passed = False
+
+test_source_row_id = f"PYTHON_TEST_{uuid.uuid4().hex}"
+test_error_message = "Python transactional error logging test."
 
 try:
-
     connection = pyodbc.connect(connection_string)
-
     cursor = connection.cursor()
+
+    print("=" * 60)
+    print("STARTING SAFE ERROR LOGGING TEST")
+    print("=" * 60)
+
+    cursor.execute("""
+        SELECT TOP 1 BatchID
+        FROM dbo.ETL_Batch
+        ORDER BY BatchID DESC;
+    """)
+
+    batch_row = cursor.fetchone()
+
+    if batch_row is None:
+        raise RuntimeError("No ETL batch exists.")
+
+    batch_id = batch_row[0]
 
     cursor.execute("""
         INSERT INTO dbo.ETL_ErrorLog
         (
-            BatchID,
-            SourceFile,
-            SourceRowID,
-            TargetTable,
-            ErrorCode,
-            ErrorMessage,
-            LoggedAt
+            BatchID, SourceFile, SourceRowID,
+            TargetTable, ErrorCode, ErrorMessage, LoggedAt
         )
+        OUTPUT INSERTED.ErrorLogID
         VALUES
-        (
-            6,
-            'students.csv',
-            'PYTHON_TEST_001',
-            'dw.Dim_Student',
-            'PYTHON_TEST_ERROR',
-            'Python error logging test successful.',
-            SYSDATETIME()
-        );
-    """)
+        (?, 'students.csv', ?, 'dw.Dim_Student',
+         'PYTHON_TEST_ERROR', ?, SYSDATETIME());
+    """, batch_id, test_source_row_id, test_error_message)
 
-    connection.commit()
-
-    print("PYTHON ERROR LOGGING TEST PASSED")
+    error_log_id = cursor.fetchone()[0]
 
     cursor.execute("""
         SELECT
-            ErrorLogID,
-            BatchID,
-            SourceFile,
-            SourceRowID,
-            TargetTable,
-            ErrorCode,
-            ErrorMessage
+            ErrorLogID, BatchID, SourceFile, SourceRowID,
+            TargetTable, ErrorCode, ErrorMessage
         FROM dbo.ETL_ErrorLog
-        WHERE BatchID = 6
-          AND SourceRowID = 'PYTHON_TEST_001';
-    """)
+        WHERE ErrorLogID = ?;
+    """, error_log_id)
 
-    for row in cursor.fetchall():
-        print(row)
+    row = cursor.fetchone()
 
+    assert row is not None
+    assert row.ErrorLogID == error_log_id
+    assert row.BatchID == batch_id
+    assert row.SourceRowID == test_source_row_id
+    assert row.ErrorCode == "PYTHON_TEST_ERROR"
+    assert row.ErrorMessage == test_error_message
 
-    except Exception as error:
+    print("INSERT TEST PASSED")
+    print("READ TEST PASSED")
+    print("DATA VALIDATION PASSED")
+    print("Temporary record:", row)
 
-        print("\n" + "=" * 60)
-        print("TRANSFORMATION FAILED")
-        print("=" * 60)
+    test_passed = True
 
-        print(error)
+except Exception as error:
+    print("ERROR LOGGING TEST FAILED")
+    print(error)
 
-        if connection:
+    if connection is not None:
+        connection.rollback()
 
-            # Rollback all uncommitted DW changes first.
-            try:
-                connection.rollback()
-            except Exception as rollback_error:
-                print("Rollback failed:", rollback_error)
-
-            if batch_id is not None:
-
-                # Log the transformation error independently.
-                try:
-                    log_etl_error(
-                        connection=connection,
-                        batch_id=batch_id,
-                        source_file=None,
-                        source_row_id=None,
-                        target_table="DW Transformation Pipeline",
-                        error_code="TRANSFORMATION_FAILED",
-                        error_message=str(error)
-                    )
-
-                    print("ERROR SUCCESSFULLY LOGGED IN SQL SERVER")
-
-                except Exception as log_error:
-                    print("Could not log ETL error:", log_error)
-
-                # Mark the ETL batch as failed.
-                try:
-                    fail_batch(connection, batch_id)
-                    print("ETL Batch marked as Failed.")
-
-                except Exception as batch_error:
-                    print("Could not update failed batch:", batch_error)
-
+    raise
 
 finally:
+    if connection is not None:
+        connection.rollback()
 
-    if connection:
+        if cursor is not None:
+            cursor.close()
+
         connection.close()
+
+    if test_passed:
+        print("SAFE ERROR LOGGING TEST PASSED")
+        print("TRANSACTION ROLLED BACK")
+        print("NO TEST DATA WAS PERMANENTLY SAVED")
